@@ -1,0 +1,6 @@
+# Jangan pernah diunggah ke GitHub
+.streamlit/secrets.toml
+data/
+__pycache__/
+*.pyc
+*.db
